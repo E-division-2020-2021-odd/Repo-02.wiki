@@ -1,4 +1,4 @@
-### |  3.1 Establishing Functions
+###   3.1 Establishing Functions
 Sl No.|Functons|
 |______|________|
 |1| Hold the stamp |
