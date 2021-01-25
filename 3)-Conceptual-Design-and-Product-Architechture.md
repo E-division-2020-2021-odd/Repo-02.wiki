@@ -16,5 +16,5 @@ Sl No.|Functons|
 |13|Carrying the paper away from the stamping site after stamping|
 |14|Indicate when the stamping is done |
 
-### Function Tree
+### 3.2 Function Tree
 
