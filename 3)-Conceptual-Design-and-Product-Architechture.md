@@ -1,1 +1,20 @@
-##  3.1 Establishing Functions
+### |  3.1 Establishing Functions
+Sl No.|Functons|
+|______|________|
+|1| Hold the stamp |
+|2|Standing on itself|
+|3|Hold the product/paper|
+|4|Sense the paper|
+|5|Indication of the turning On or Off of the system |
+|6|Hold the ink pad |
+|7|Precise movement of the products/papers towards the stamping site |
+|8|Movement of Shaft/rolling for the conveyor belt |
+|9|Proper Stamping of information |
+|10|Base of the machine |
+|11|Drawing of power from the battery|
+|12|Holding of the stamp |
+|13|Carrying the paper away from the stamping site after stamping|
+|14|Indicate when the stamping is done |
+
+### Function Tree
+
