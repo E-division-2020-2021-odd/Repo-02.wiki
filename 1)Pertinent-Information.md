@@ -7,7 +7,7 @@ The various modern stamping machining processes getting widely used in the indus
 booklet as the Bachelor of Mechanical Engineering project. The important vision of this machine is to fabricate themachine in minimum cost and profitable output. Also the machine is simple to maintain and easy to operate. By using automatic stamping machine it is easy to print the logo, name, sticker on blank paper, metal and leather. Hence to attempt this needs fabrication of automatic stamping machine is needed. Although paper is the most common material, it is also frequently done on metals, plastics, cloth and composite materials. On paper it is usually carried out as a large-scale industrial process and is a needful part of stamping. Automation can be defined as the “technology concerned with application of mechanical, electronic and computer-based systems to operate and control production”. There are many reasons for automating the process. The reason may be to reduce manufacturing lead time, to increase labour productivity or to improve the worker safety, etc.
 
 
-PRINCIPLE OF OPERATION
+### PRINCIPLE OF OPERATION
 The Automatic Stamping Machine is working with Geneva
 mechanism. The geneva drive is gear mechanism that
 translate a continuous rotation movement into intermittent
@@ -24,7 +24,7 @@ The main component of Automatic Stamping Machine are:
 5. Geneva mechanism
 6. Simple crank mechanism
 
-LITERATURE SURVEY
+### LITERATURE SURVEY
 1)Literature survey on Geneva Mechanism:-
 D.S. Welkar[1], Automatic and Pad Printing Machining is
 presented and analysed. In this stamping machine working on
@@ -196,7 +196,7 @@ FUTURE SCOPE:
 colleges etc. It can further fabricate with high speed and easy
 manufacturing with different mechatronics structure
 
-REFERENCES:
+### REFERENCES:
 1. Mr. D .S .Welkar, Lalit S.Saindane, Niraj S. Nerker, Harshal
 R.Baviskar, Vishal P. Sonawane, “ AUTOMATIC STAMPING
 AND PAD PRINTING MACHINE”, 7
