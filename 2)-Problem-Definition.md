@@ -2,7 +2,7 @@
 Create an Automatic Stamping Machine which will help in stamping the information on the packed products/papers.
 ## 1.1) Question and Answers
 |Sl.no| Question | Answer | Objective/Constraint/Function|
-|________|______________________________|
+|-----|----------|--------|------------------------------|
 |1| What must be the budget for the machine | Rs. 4000| Constraint|
 |2|What must be area / size of the machine| Dimensions: 3ftx3ftx2ft | Constraint|
 |3|The machine should be portable or fixed | The machine should be portable | Objective|
