@@ -1,6 +1,6 @@
 ###   3.1 Establishing Functions
-Sl No.|Functons|
-|______|________|
+|Sl No.| Functions|
+|______|__________|
 |1| Hold the stamp |
 |2|Standing on itself|
 |3|Hold the product/paper|
