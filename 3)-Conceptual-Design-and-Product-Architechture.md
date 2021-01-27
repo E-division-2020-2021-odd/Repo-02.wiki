@@ -18,3 +18,20 @@
 
 ### 3.2 Function Tree
 
+
+
+
+
+
+### 3.3) Functional Clustersing 
+
+
+
+
+
+### 3.4) Sub Systems Identified
+1) Paper Handling Unit
+2) Stamp Handling Unit 
+3) Indicator System
+4) Machine Structure Unit
+
