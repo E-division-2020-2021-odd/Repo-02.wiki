@@ -17,12 +17,12 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |12| No. of Stamp at a time | One stamp at a time| Function|
 ## 1.2) Identify constraints
 |Sl.no| Constraints |
-|_____|_____________|
+|-----|-------------|
 |1|The Budget should be Rs. 4000|
 |2|The Dimensions should be 3Ftx3Ft|
 ## 1.3)Customer Objectives
 |Sl.no| Objectives |
-|_____|____________|
+|-----|------------|
 |1|Machine should be portable|
 |2|Machine should work for 3 hours  continuously|
 |3|Machine should work on battery power source|
