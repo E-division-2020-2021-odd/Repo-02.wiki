@@ -23,7 +23,7 @@
 
 
 
-### 3.3) Functional Clustersing 
+### 3.3) Functional Clustering 
 
 
 
@@ -35,3 +35,8 @@
 3) Indicator System
 4) Machine Structure Unit
 
+
+### 3.5) Establishing Means - Morphological Chart
+
+
+### 3.6) Concept Generation 
