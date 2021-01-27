@@ -32,6 +32,7 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |7| Mode of Stamping must be Ink stamping|
 ## 1.4) Establish Functions
 |Sl.no| Functions  |
+|-----|------------|
 |1| Should stamp the company name, address and Contact number| 
 |2|Machine must do One stamp at a time|
 ## Problem Definition
