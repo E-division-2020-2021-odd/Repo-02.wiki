@@ -8,12 +8,12 @@
 |5|Indication of the turning On or Off of the system |
 |6|Hold the ink pad |
 |7|Precise movement of the products/papers towards the stamping site |
-|8|Movement of Shaft/rolling for the conveyor belt |
-|9|Proper Stamping of information |
-|10|Base of the machine |
-|11|Holding of the stamp |
-|12|Carrying the paper away from the stamping site after stamping|
-|13|Indicate when the stamping is done |
+
+|8|Proper Stamping of information |
+|9|Base of the machine |
+|10|Holding of the stamp |
+|11|Carrying the paper away from the stamping site after stamping|
+|12|Indicate when the stamping is done |
 
 ### 3.2) Function Tree
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20101656.png?raw=true)
