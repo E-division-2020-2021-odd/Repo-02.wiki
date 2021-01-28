@@ -32,7 +32,7 @@
 ### 3.4) Sub Systems Identified
 1) Paper Handling Unit
 2) Stamp Handling Unit 
-3) Indicator Unit
+3) Indicators Unit
 4) Machine Structure Unit
 
 
