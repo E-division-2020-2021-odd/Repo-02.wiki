@@ -18,7 +18,7 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |-----|-------------|
 |1|The Budget should be Rs. 4000|
 |2|The Dimensions should be 1.5Ftx1.5Ft|
-|3|The Stamp Site should be 1.2cmx3.6cm|
+|3|The Stamp Size should be 1.2cmx3.6cm|
 ## 1.3)Customer Objectives
 |Sl.no| Objectives |
 |-----|------------|
