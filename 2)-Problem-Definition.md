@@ -10,7 +10,7 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |5| What must be the stamping type ink or thermal| Ink stamping | Objective |
 |6| Color of the ink | Blue | Objective |
 |7| What should be the information in the stamp | Company name, address and contact number| Function|
-|8| What must be the size of the stamp| 1.2cmx3.6cm |Objective|
+|8| What must be the size of the stamp| 1.2cmx3.6cm |Constraint|
 |9| Number of person needed for the operating of the machine. | Single person operated |Objective|
 |10| Operating power must be on Battery or Electricity | Battery working | Objective |
 |11| Duration between the ink refill | Monthly once |Objective|
