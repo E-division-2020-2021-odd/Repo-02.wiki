@@ -29,8 +29,7 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |3|Machine should work on battery power source|
 |4|Ink refill should be once in a month|
 |5|Machine should be capable of being operated by a single person |
-|6|The size of the stamp must be 1.2cmx3.6cm|
-|7| Mode of Stamping must be Ink stamping|
+|6| Mode of Stamping must be Ink stamping|
 ## 1.4) Establish Functions
 |Sl.no| Functions  |
 |-----|------------|
