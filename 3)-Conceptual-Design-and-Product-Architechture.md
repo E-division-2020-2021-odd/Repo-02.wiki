@@ -14,7 +14,8 @@
 |11|Carrying the paper away from the stamping site after stamping|
 |12|Indicate when the stamping is done |
 
-### 3.2) Function Tree![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20191944.png?raw=true)
+### 3.2) Function Tree
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20191944.png?raw=true)
 
 
 
@@ -22,7 +23,7 @@
 
 
 ### 3.3) Functional Clustering 
-![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20101358.png?raw=true)
+https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20194545.png?raw=true
 
 
 
