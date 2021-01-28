@@ -11,10 +11,9 @@
 |8|Movement of Shaft/rolling for the conveyor belt |
 |9|Proper Stamping of information |
 |10|Base of the machine |
-|11|Drawing of power from the battery|
-|12|Holding of the stamp |
-|13|Carrying the paper away from the stamping site after stamping|
-|14|Indicate when the stamping is done |
+|11|Holding of the stamp |
+|12|Carrying the paper away from the stamping site after stamping|
+|13|Indicate when the stamping is done |
 
 ### 3.2) Function Tree
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20101656.png?raw=true)
