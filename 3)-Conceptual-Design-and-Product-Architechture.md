@@ -8,7 +8,6 @@
 |5|Indication of the turning On or Off of the system |
 |6|Hold the ink pad |
 |7|Precise movement of the products/papers towards the stamping site |
-
 |8|Proper Stamping of information |
 |9|Base of the machine |
 |10|Holding of the stamp |
