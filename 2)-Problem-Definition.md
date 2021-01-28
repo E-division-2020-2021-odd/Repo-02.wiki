@@ -24,10 +24,9 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |-----|------------|
 |1|Machine should be portable|
 |2|Machine should work for 3 hours  continuously|
-|3|Machine should work on battery power source|
-|4|Ink refill should be once in a month|
-|5|Machine should be capable of being operated by a single person |
-|6| Mode of Stamping must be Ink stamping|
+|3|Ink refill should be once in a month|
+|4|Machine should be capable of being operated by a single person |
+|5| Mode of Stamping must be Ink stamping|
 ## 1.4) Establish Functions
 |Sl.no| Functions  |
 |-----|------------|
