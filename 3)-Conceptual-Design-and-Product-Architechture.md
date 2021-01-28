@@ -15,7 +15,7 @@
 |12|Indicate when the stamping is done |
 
 ### 3.2) Function Tree
-![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20101656.png?raw=true)
+https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20191944.png?raw=true
 
 
 
