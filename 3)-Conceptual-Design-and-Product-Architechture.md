@@ -16,7 +16,7 @@
 |13|Carrying the paper away from the stamping site after stamping|
 |14|Indicate when the stamping is done |
 
-### 3.2 Function Tree
+### 3.2) Function Tree
 
 
 
