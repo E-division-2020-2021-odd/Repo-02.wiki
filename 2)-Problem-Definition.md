@@ -26,6 +26,7 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |2|Machine should work for 3 hours  continuously|
 |3|Ink refill should be once in a month|
 |4| Mode of Stamping must be Ink stamping|
+|5|Ink color must be Blue color|
 ## 1.4) Establish Functions
 |Sl.no| Functions  |
 |-----|------------|
