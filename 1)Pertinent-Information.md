@@ -13,6 +13,8 @@ https://i.ytimg.com/vi/FwiGPVqmz78/maxresdefault.jpg
 
 https://www.youtube.com/watch?v=s0hUzyspu7Y
 
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20194545.png)
+
 
 ### PRINCIPLE OF OPERATION
 The Automatic Stamping Machine is working with Geneva
