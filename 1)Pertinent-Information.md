@@ -195,6 +195,7 @@ FUTURE SCOPE:
  This design can be used at Government offices, Post offices,
 colleges etc. It can further fabricate with high speed and easy
 manufacturing with different mechatronics structure
+![](https://www.google.co.in/search?q=automatic+stamping+machine+on+paper&sxsrf=ALeKk01F_mxNPjbo5yNyeLIH-g3fP_qtvQ:1611879396017&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi72cfW7r_uAhVNzTgGHVuXDvcQ_AUoAnoECAUQBA&biw=1536&bih=760#imgrc=1JtdKX0wbB-ZnM)
 
 ### REFERENCES:
 1. Mr. D .S .Welkar, Lalit S.Saindane, Niraj S. Nerker, Harshal
