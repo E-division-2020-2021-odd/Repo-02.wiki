@@ -25,8 +25,9 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |Sl.no| Objectives |
 |-----|------------|
 |1|Machine should be portable|
-|2|Ink refill should be once in a month|
-|3|Ink color must be Blue color|
+|2|Easy to use Machine|
+|3|Ink refill should be once in a month|
+|4|Ink color must be Blue color|
 ## 1.4) Establish Functions
 |Sl.no| Functions  |
 |-----|------------|
