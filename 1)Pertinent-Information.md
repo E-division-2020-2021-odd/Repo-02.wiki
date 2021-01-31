@@ -88,7 +88,7 @@ PLC was successfully designed and developed. Arun S, Sree
 Rajendra[11]. The press is the punching machine tool
 designed to punch blank of sheet by applying mechanical
 force or pressure. 
-### Available Resources 
+## Available Alternative Machines 
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Stamping%20machine%205.jpg?raw=true)
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Stamping%20machine%202.jpg?raw=true)
