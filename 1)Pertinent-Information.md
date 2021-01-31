@@ -89,6 +89,9 @@ Rajendra[11]. The press is the punching machine tool
 designed to punch blank of sheet by applying mechanical
 force or pressure. 
 ### Available Resources 
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Stamping%20machine%205.jpg?raw=true)
+
+
 
 ### REFERENCES:
 1. Mr. D .S .Welkar, Lalit S.Saindane, Niraj S. Nerker, Harshal
