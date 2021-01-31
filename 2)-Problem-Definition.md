@@ -3,7 +3,7 @@ Create an Automatic Stamping Machine which will help in stamping the information
 ## 1.1) Question and Answers
 |Sl.no| Question | Answer | Objective/Constraint/Function|
 |-----|----------|--------|------------------------------|
-|1| What must be the budget for the machine | Rs. 4000| Constraint|
+|1| What must be the budget for the machine | Rs. 4500| Constraint|
 |2|What must be area / size of the machine| Dimensions: 1.5ftx1.5ftx1.5ft | Constraint|
 |3|The machine should be portable or fixed | The machine should be portable | Objective|
 |4|What must be the working hours for the machine | 3 hours| Constraint|
@@ -26,7 +26,7 @@ Create an Automatic Stamping Machine which will help in stamping the information
 ## 1.3) Identify constraints
 |Sl.no| Constraints |
 |-----|-------------|
-|1|The Budget should be Rs. 4000|
+|1|The Budget should be Rs. 4500|
 |2|The Dimensions should be 1.5Ftx1.5Ft|
 |3|Machine should work for 3 hours  continuously| 
 |4|The Stamp Size should be 1.2cmx3.6cm|
