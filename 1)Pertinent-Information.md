@@ -24,70 +24,7 @@ The main component of Automatic Stamping Machine are:
 5. Geneva mechanism
 6. Simple crank mechanism
 
-### LITERATURE SURVEY
-1)Literature survey on Geneva Mechanism:-
-D.S. Welkar[1], Automatic and Pad Printing Machining is
-presented and analysed. In this stamping machine working on
-principle of Microcontroller. Using this machine we can
-easily print our logo or name on leather, card board, papers,
-and plastic articles crafts by using pad printing tool.S. M.
-Pimpalgoankar[2], Automatic stamping machine for post
-card to overcome the usage of manual repetitive stamping
-work. In works on the principle of utilizing electric energy to
-mechanical energy by Rack & Pinion mechanism for Post
-Card. Using this machine for post cards faster work can be
-done at post office and efficient work can be performed
-through this machine. Mohd Jazirin Bin Shamsul Bahrin [3]
-Programmable logic control application for stamping
-operation. This machine is done by integrating
-Programmable Logic Control (PLC) with Pneumatic Driven
-Stamping machine. The rubber stamping machine running
-smoothly , fast & produce high quality stamping product
-using PLC with desired process sequence. Mr.
-Ravipothina,[4] This works on automatic Pneumatic
-stamping machine with help of transformer, Air compressor,
-Solenoid switches & Microcontroller. The general purpose
-of this machine is to provide automatic pneumatic stamping
-machine with low power consumption, and effective
-performance. Yusha Patel,[5], It is an Arduino Controlled
-Paper Stamping Machine that works on an Arduino controller
-which controls feed and stamping mechanism of paper. On
-this machine different size papers can be stamped
-continuously & very easy to use and also it has smooth
-operation output. Akshay Gundawar,[6]. The idea behind the
-project is to create a pneumatic stamping machine at a very
-low cost. For branding or stamping, logos is needed and
-identification of product. Create impressions on sheet metals
-for small thickness. The general purpose of the present
-invention, which will be described subsequently in greater
-details, is to provide a portable automatic pneumatic
-stamping machine. P. R Dadigamuwa,[7] Automated paper
-gathering and folding machine mainly consists of paper
-gathering, paper feeding, paper folding, and stamping
-mechanisms friction feed method was used to make the paper
-feeding mechanism in proposed machine. This automated
-machine is portable and capable of working independently
-without much human intervention also durable and is less of
-disruptions. Rakesh Sehgala,[8], An attempt has been made
-to achieve the stamping operation by means of a mechanism
-which is an inversion of the well known four bar chain
-mechanism with stamp, stamp pad and the conveyor belt as
-its limits of travel. It aspect that this paper highlights is how a
-whole set-up for marking, punching or stamping can be made
-to operate with a single drive without the need to use a
-separate drive for the conveyor belt. Ekta Tripathi,[9], A
-sorting and stamping machine have main task of sorting
-letters according to the pin codes. This method is highly
-efficient in sorting printed letters occupies very little space
-and is a one-time investment that provides invaluable future
-returns. Pawan Koppa[10]. The idea behind this project is to
-develop atomize sequence of stamping using PLC in electro
-pneumatic stamping machine. An automatic stamping
-machine working on the principle of electro-pneumatics and
-PLC was successfully designed and developed. Arun S, Sree
-Rajendra[11]. The press is the punching machine tool
-designed to punch blank of sheet by applying mechanical
-force or pressure. 
+
 ## Available Alternative Machines 
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Stamping%20machine%205.jpg?raw=true)
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Stamping%20machine%202.jpg?raw=true)
