@@ -18,19 +18,19 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |-----|-------------|
 |1|The Budget should be Rs. 4000|
 |2|The Dimensions should be 1.5Ftx1.5Ft|
-|3|The Stamp Size should be 1.2cmx3.6cm|
+|3|Machine should work for 3 hours  continuously| 
+|4|The Stamp Size should be 1.2cmx3.6cm|
 ## 1.3)Customer Objectives
 |Sl.no| Objectives |
 |-----|------------|
 |1|Machine should be portable|
 |2|Ink refill should be once in a month|
-|3| Mode of Stamping must be Ink stamping|
-|4|Ink color must be Blue color|
+|3|Ink color must be Blue color|
 ## 1.4) Establish Functions
 |Sl.no| Functions  |
 |-----|------------|
 |1| Should stamp the company name, address and Contact number|
-|2|Machine should work for 3 hours  continuously| 
+|2| Mode of Stamping must be Ink stamping|
 |3|Machine must do One stamp at a time|
 
 ## Problem Definition
