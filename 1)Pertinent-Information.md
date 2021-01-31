@@ -7,13 +7,6 @@ The various modern stamping machining processes getting widely used in the indus
 booklet as the Bachelor of Mechanical Engineering project. The important vision of this machine is to fabricate themachine in minimum cost and profitable output. Also the machine is simple to maintain and easy to operate. By using automatic stamping machine it is easy to print the logo, name, sticker on blank paper, metal and leather. Hence to attempt this needs fabrication of automatic stamping machine is needed. Although paper is the most common material, it is also frequently done on metals, plastics, cloth and composite materials. On paper it is usually carried out as a large-scale industrial process and is a needful part of stamping. Automation can be defined as the “technology concerned with application of mechanical, electronic and computer-based systems to operate and control production”. There are many reasons for automating the process. The reason may be to reduce manufacturing lead time, to increase labour productivity or to improve the worker safety, etc.
 Pjbo5yNyeLIH-ghttps://www.google.co.in/search?q=automatic+stamping+machine+on+paper&sxsrf=ALeKk01F_mxN3fP_qtvQ:1611879396017&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi72cfW7r_uAhVNzTgGHVuXDvcQ_AUoAnoECAUQBA&biw=1536&bih=760#imgrc=1JtdKX0wbB-ZnM
 
-https://www.google.co.in/url?sa=i&url=https%3A%2F%2Fm.youtube.com%2Fwatch%3Fv%3DFwiGPVqmz78&psig=AOvVaw3W6YQqQCCOrZoegHJn4HOS&ust=1611965798012000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIi1vdjuv-4CFQAAAAAdAAAAABAh
-
-https://i.ytimg.com/vi/FwiGPVqmz78/maxresdefault.jpg
-
-https://www.youtube.com/watch?v=s0hUzyspu7Y
-
-![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Screenshot%202021-01-28%20194545.png)
 
 
 ### PRINCIPLE OF OPERATION
