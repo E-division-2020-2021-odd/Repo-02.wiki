@@ -13,6 +13,7 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |8| What must be the size of the stamp| 1.2cmx3.6cm |Constraint|
 |9| Duration between the ink refill | Monthly once |Objective|
 |10| No. of Stamp at a time | One stamp at a time| Function|
+|11|Type of functioning complex or easy to use| Easy to use | Objective |
 ## 1.2) Identify constraints
 |Sl.no| Constraints |
 |-----|-------------|
