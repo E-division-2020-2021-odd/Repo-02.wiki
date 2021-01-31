@@ -39,3 +39,4 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/WhatsApp%20Image%202021-01-31%20at%2010.03.27%20PM.jpeg?raw=true)
 
 ### 3.6) Concept Generation 
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Conceptusl%20designing.jpg?raw=true)
