@@ -91,6 +91,8 @@ force or pressure.
 ### Available Resources 
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Stamping%20machine%205.jpg?raw=true)
 
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Stamping%20machine%202.jpg?raw=true)
+
 
 
 ### REFERENCES:
