@@ -93,6 +93,8 @@ force or pressure.
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Stamping%20machine%202.jpg?raw=true)
 
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Stamping%20machine%203.png?raw=true)
+
 
 
 ### REFERENCES:
