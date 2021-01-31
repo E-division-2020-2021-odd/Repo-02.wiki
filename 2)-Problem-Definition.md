@@ -39,4 +39,4 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |3|Machine must do One stamp at a time|
 
 ## Problem Definition
-Design a Automatic Stamping machine which is portable and easy to use. Which stamps the information in ink of blue color. The budget of the construction of the machine should be limited to Rs. 4500 , the dimensions should be of 1.5ftx1.5ft of area, should work continuously for 3 hours & the stamp must be of size 1.2cmx3.6cm. The Machine should stamp Company name , logo , address and contact details. The stamping must be of ink mode & must proceed with one stamp at a time.   
+Design a Automatic Stamping machine which is portable and easy to use. Which stamps the information in ink of blue color. The cost for the construction of the machine should be limited to Rs. 4500 , the dimensions should be of 1.5ftx1.5ft of area, should work continuously for 3 hours & the stamp must be of size 1.2cmx3.6cm. The Machine should stamp Company name , logo , address and contact details. The stamping must be of ink mode & must proceed with one stamp at a time.   
