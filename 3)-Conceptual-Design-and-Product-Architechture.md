@@ -37,6 +37,7 @@
 
 
 ### 3.5) Establishing Means - Morphological Chart
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/mopho%20final.jpg?raw=true)
 
 ### 3.6) Concept Generation 
 
