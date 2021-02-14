@@ -23,6 +23,7 @@ The main component of Automatic Stamping Machine are:
 4. Rollers
 5. Geneva mechanism
 6. Simple crank mechanism
+ ### How does The Automatic Stamping Machine works.
 
 
 ## Available Alternative Machines 
