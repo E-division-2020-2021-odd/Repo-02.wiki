@@ -12,7 +12,7 @@
 | 5.| Rubber Pad | Rubber | 1.5cm x 4cm | 1 | |
 | 6.| Ink Stamp | Rubber based | 1.2cm x 3.6cm | 1 | |
 | 7.| Glue | | | 1 | |
-| 8.| Plastic pipe | | 1 |  |
+| 8.| Plastic pipe | |  | 1 |
 | 9.| Aluminium rod | Aluminium | 1.2 ft | 1 | |
 | 10.| Threaded rod | Steel | | 1|  |
 | 11.| Ink Pad | | Camlin | 1 | |
