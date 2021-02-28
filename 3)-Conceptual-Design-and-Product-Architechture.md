@@ -83,3 +83,7 @@
 | Concept-4 | Easy to use Machine | | |
 | Concept-4 | Ink color must be blue color | 0 | The color is same as that of Datum |
 | Concept-4 | Aesthetically pleasing | | |
+### 3.10) Selected Design 
+### Concept-2
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/WhatsApp%20Image%202021-02-28%20at%2012.50.33%20PM.jpeg?raw=true)
+3.11)Detailed Drawing 
