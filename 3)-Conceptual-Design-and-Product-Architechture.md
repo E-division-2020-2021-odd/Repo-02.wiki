@@ -54,5 +54,10 @@
 |4.| Aesthetic value | 10 |  
 
 ### 3.8)Pug Chart
-|
-|------|----------|
+| Objectives | Concept-1 | Concept-2 | Concept -3| Concept-4|
+|------------|-----------|-----------|-----------|----------|
+| Machine should be Portable | | | |
+| Easy to use Machine | | | |
+| Ink color must be blue | | | |
+| Aesthetically pleasing | | | |
+ 
