@@ -76,7 +76,7 @@
 | Concept-2 | Machine should be Portable | 0 | The concept is equally portable as compared to the Datum | 
 | Concept-2 | Easy to use Machine | + | Because the whole machine is working on the control of the Actuators |
 | Concept-2 | Ink color must be blue color | 0 | The color is same as that of Datum |
-| Concept-2 | Aesthetically pleasing | ++| The concept is equally portable as compared to the Datum  |
+| Concept-2 | Aesthetically pleasing | ++| Involves some Actuators which make the machine look Aesthetically pleasing |
 | Concept-3 | Machine should be Portable | 0 | The concept is equally portable as compared to the Datum |
 | Concept-3 | Easy to use Machine | - | Because the four bar mechanisms involves some complications |
 | Concept-3 | Ink color must be blue color | 0 | The color is same as that of Datum |
