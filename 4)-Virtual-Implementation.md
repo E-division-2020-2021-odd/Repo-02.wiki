@@ -9,5 +9,14 @@
 | 2.| Arduino Board | | MEGA Arduino IDE | 1 | |
 | 3.| Solenoid | | Small electromagnetic solenoid  | 1 | |
 | 4.| Conveyor belt | Rubber | 1.3ft in length | 1 | |
-| 5.|  Rubber Pad | Rubber | 1.5cm x 4cm | 1 | |
-| 6.| Ink Stamp | Rubber based | 1.
+| 5.| Rubber Pad | Rubber | 1.5cm x 4cm | 1 | |
+| 6.| Ink Stamp | Rubber based | 1.2cm x 3.6cm | 1 | |
+| 7.| Glue | | | 1 | |
+| 8.| Plastic pipe | | |  |
+| 9.| Aluminium rod | Aluminium | 1.2 ft | 1 | |
+| 10.| Threaded rod | Steel | | 1|  |
+| 11.| Ink Pad | | Camlin | 1 | |
+| 12.| Adapter | | 12volts | 1 | |
+| 13.| Wires | | Copper wires: M to M , M & F , M & M | 20 |  |
+| 14.| LED | | Red colored | | |
+  
