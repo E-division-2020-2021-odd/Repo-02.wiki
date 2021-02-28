@@ -25,7 +25,7 @@ The main component of Automatic Stamping Machine are:
 6. Simple crank mechanism
 
 
-## Available Alternative Machines 
+## Available Alternative Machines In The Market
 ### 1st Alternative
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/stamp%201%201.jpg?raw=true)
 
