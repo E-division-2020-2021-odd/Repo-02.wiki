@@ -36,40 +36,4 @@ The main component of Automatic Stamping Machine are:
 
 
 
-### REFERENCES:
-1. Mr. D .S .Welkar, Lalit S.Saindane, Niraj S. Nerker, Harshal
-R.Baviskar, Vishal P. Sonawane, “ AUTOMATIC STAMPING
-AND PAD PRINTING MACHINE”, 7
-th International
-Conference on Science, Technology and Management ,
-ISBN:978-93-86171-30-6, 2005.
-2. Mr. S. M. Pimpalgaonkar, Mr. S. V. Kale, Mr. S. G. Ghugal,
-Mrs. S. V. Borkar, “Automatic Stamping Machine for Post Card
-to Over Come the Usage of Manual Repetitive Stamping
-Work”, International Journal For Research In Emerging
-Science And Technology ,Special Issue ,2007.
-3. Mohd Jazirin Bin Shamsul , “Programmable logic control
-application for stamping operation”, University Teknikal
-Maleshiya Melaka ,2008.
-4. Mr. Ravipothina,B.Raju, G. Upendra Kumar, “Automatic
-pneumatic stamping machine” , International Journal &
-Magazine Of Engineering,Technology,Management And
-Research ,2008.
-5. Yusha Patel, Prajakta Atale , Maitri Shah, R. S. Deshmukh,
-“Arduino controlled automatic paper stamping machine.”,
-International Journal of Scientific & Engineering Research,
-Volume 8, Issue 2, ISSN 2229-5518 2009.
-6. Akshay Gundawar1, Yogesh Shahane2, Aditya Kathar3, Prof.
-S. A. Shimple4, “Pneumatic stamping machine”, Vol-3 Issue-3,
-IJARIIE-ISSN(O)-2395-4396, 2009,
-7. Thivanka Kasun Gunawardena, P R Dadigamuwa and B G D A
-Madhusanka, “Low Cost Automated Machine for Paper
-Gathering and Folding.”, European Journal of Advances in
-Engineering and Technology, Vol 2(2): 40-43, 2009.
-8. Rakesh Sehgala & Ashim Sharmab , “A graphical approach
-for.kinematic design and development of an automatic stamping
-machine. using four bar chain”, Indian Journal of Engineering
-& Materials Sciences, Vol. 15, pp. 229-235, June-2009.![]
-
-(https://www.google.co.in/search?q=automatic+stamping+machine&sxsrf=ALeKk02EagRpFPHeLXrbG--stCioJ1C0AA:1611159120835&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj0osu486ruAhVWdCsKHTveBTEQ_AUoA3oECAMQBQ&biw=1536&bih=760#imgrc=a9GLfF94uigE_M)
 
