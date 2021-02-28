@@ -64,19 +64,19 @@
 ### 3.9)Justification
 | Concepts | Objectives | Score given | Justification |
 |----------|------------|-------------|---------------|
-| Concept-1 | | | |
-| Concept-1 | | | |
-| Concept-1 | | | |
-| Concept-1 | | | |
-| Concept-2 | | | | 
-| Concept-2 | | | |
-| Concept-2 | | | |
-| Concept-2 | | | |
-| Concept-3 | | | |
-| Concept-3 | | | |
-| Concept-3 | | | |
-| Concept-3 | | | |
-| Concept-4 | | | |
-| Concept-4 | | | |
-| Concept-4 | | | |
-| Concept-4 | | | |
+| Concept-1 | Machine should be Portable | | |
+| Concept-1 | Easy to use Machine | | |
+| Concept-1 | Ink color must be blue color | | |
+| Concept-1 | Aesthetically pleasing | | |
+| Concept-2 | Machine should be Portable | | | 
+| Concept-2 | Easy to use Machine | | |
+| Concept-2 | Ink color must be blue color | | |
+| Concept-2 | Aesthetically pleasing | | |
+| Concept-3 | Machine should be Portable | | |
+| Concept-3 | Easy to use Machine | | |
+| Concept-3 | Ink color must be blue color | | |
+| Concept-3 | Aesthetically pleasing | | |
+| Concept-4 | Machine should be Portable | | |
+| Concept-4 | Easy to use Machine | | |
+| Concept-4 | Ink color must be blue color | | |
+| Concept-4 | Aesthetically pleasing | | |
