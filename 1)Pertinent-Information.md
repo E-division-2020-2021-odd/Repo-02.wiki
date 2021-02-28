@@ -33,5 +33,6 @@ The main component of Automatic Stamping Machine are:
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/stamp%202%202.jpg?raw=true)
 
 ### 3rd Alternative 
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/stamp%203%203.jpg?raw=true)
 
 ### 4th Alternative
