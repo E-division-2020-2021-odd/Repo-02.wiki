@@ -61,10 +61,10 @@
 | Machine should be Portable | Datum | 0 | 0 | 0 |
 | Easy to use Machine | Datum | + | 0 | - |
 | Ink color must be blue | Datum | 0 | 0 | 0 |
-| Aesthetically pleasing | Datum | ++ | - | - |
+| Aesthetically pleasing | Datum | ++ | 0 | - |
 | +Score | Datum | 28 | 0 | |
-| -Score | Datum | 0 | | |
-| Total | Datum | 28 | | |
+| -Score | Datum | 0 |-8 | |
+| Total | Datum | 28 |-8 | |
 
 ### 3.9)Justification
 | Concepts | Objectives | Score given | Justification |
@@ -78,9 +78,9 @@
 | Concept-2 | Ink color must be blue color | 0 | The color is same as that of Datum |
 | Concept-2 | Aesthetically pleasing | ++| The concept is equally portable as compared to the Datum  |
 | Concept-3 | Machine should be Portable | 0 | The concept is equally portable as compared to the Datum |
-| Concept-3 | Easy to use Machine | | |
+| Concept-3 | Easy to use Machine | - | Because the four bar mechanisms involves some complications |
 | Concept-3 | Ink color must be blue color | 0 | The color is same as that of Datum |
-| Concept-3 | Aesthetically pleasing | | |
+| Concept-3 | Aesthetically pleasing | 0 | No much Aesthetic difference when compared to the datum  |
 | Concept-4 | Machine should be Portable | 0 | The concept is equally portable as compared to the Datum |
 | Concept-4 | Easy to use Machine | | |
 | Concept-4 | Ink color must be blue color | 0 | The color is same as that of Datum |
