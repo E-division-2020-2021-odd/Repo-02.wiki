@@ -60,4 +60,23 @@
 | Easy to use Machine | Datum | + | 0 | - |
 | Ink color must be blue | Datum | 0 | 0 | 0 |
 | Aesthetically pleasing | Datum | ++ | - | - |
- 
+
+### 3.9)Justification
+| Concepts | Objectives | Score given | Justification |
+|----------|------------|-------------|---------------|
+| Concept-1 | | | |
+| Concept-1 | | | |
+| Concept-1 | | | |
+| Concept-1 | | | |
+| Concept-2 | | | | 
+| Concept-2 | | | |
+| Concept-2 | | | |
+| Concept-2 | | | |
+| Concept-3 | | | |
+| Concept-3 | | | |
+| Concept-3 | | | |
+| Concept-3 | | | |
+| Concept-4 | | | |
+| Concept-4 | | | |
+| Concept-4 | | | |
+| Concept-4 | | | |
