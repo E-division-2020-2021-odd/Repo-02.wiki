@@ -41,5 +41,7 @@
 
 ### 3.6) Concept Generation 
 
-
+1)1st Concept
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/stamp%202.jpeg?raw=true)
+2)2nd Concept
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/WhatsApp%20Image%202021-02-28%20at%2012.50.33%20PM.jpeg?raw=true)
