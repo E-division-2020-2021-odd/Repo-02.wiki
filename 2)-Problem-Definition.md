@@ -6,13 +6,14 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |1| What must be the budget for the machine | Rs. 4500| Constraint|
 |2|What must be area / size of the machine| Dimensions: 1.5ftx1.5ftx1.5ft | Constraint|
 |3|The machine should be portable or fixed | The machine should be portable | Objective|
-|4|What must be the working hours for the machine | 3 hours| Constraint|
+|4|What must be the working hours for the machine .| 3 hours| Constraint|
 |5| What must be the stamping type ink or thermal| Ink stamping | Function |
 |6| Color of the ink | Blue | Objective |
 |7| What should be the information in the stamp | Company name, address and contact number| Function|
 |8| What must be the size of the stamp| 1.2cmx3.6cm |Constraint|
 |9| No. of Stamp at a time | One stamp at a time| Function|
 |10|Type of functioning complex or easy to use| Easy to use | Objective |
+|11| How must be the machine Aesthetically | Machine should be Aesthetically | Objective |  
 
 ## 1.2)Customer Objectives
 |Sl.no| Objectives |
