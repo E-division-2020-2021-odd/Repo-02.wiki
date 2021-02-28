@@ -21,6 +21,7 @@ Create an Automatic Stamping Machine which will help in stamping the information
 |1|Machine should be portable|
 |2|Easy to use Machine|
 |3|Ink color must be Blue color|
+|4| Machine should be Aesthetically pleasing |
 
 ## 1.3) Identify constraints
 |Sl.no| Constraints |
