@@ -7,6 +7,7 @@
 |-------|-----------|------------------------------------------|------------------------|---------------|---------------------|
 | 1.| D.C Motor | | 100 RPM | 2 | |
 | 2.| Arduino Board | | MEGA Arduino IDE | 1 | |
-| 3.| Solenoid | | Electromagnetic Solenoid | 1 | |
-| 4.| Conveyor belt | Rubber | GM | 1 | Alibaba.com | |
-| 5.|  
+| 3.| Solenoid | | Small electromagnetic solenoid  | 1 | |
+| 4.| Conveyor belt | Rubber | 1.3ft in length | 1 | |
+| 5.|  Rubber Pad | Rubber | 1.5cm x 4cm | 1 | |
+| 6.| Ink Stamp | Rubber based | 1.
