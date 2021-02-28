@@ -48,7 +48,10 @@
 ### 3.7)Weightage to Objectives
 |Sl.No| Objectives | Weightage |
 |-----|------------|-----------|
-|1.|
+|1.| Machine Should be portable| 10 |
+|2.| Easy to use Machine| 8 |
+|3.| Ink color must be blue color| 5 |
+|4.| Aesthetic value | 10 |  
 
 ### 3.8)Pug Chart
 |
