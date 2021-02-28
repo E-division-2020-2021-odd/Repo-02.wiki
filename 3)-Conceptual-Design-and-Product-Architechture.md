@@ -60,6 +60,9 @@
 | Easy to use Machine | Datum | + | 0 | - |
 | Ink color must be blue | Datum | 0 | 0 | 0 |
 | Aesthetically pleasing | Datum | ++ | - | - |
+| +Score | Datum | 28 | 0 | |
+| -Score | Datum | 0 | | |
+| Total | Datum | 28 | | |
 
 ### 3.9)Justification
 | Concepts | Objectives | Score given | Justification |
