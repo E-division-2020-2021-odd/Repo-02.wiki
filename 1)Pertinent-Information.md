@@ -45,3 +45,4 @@ The main component of Automatic Stamping Machine are:
 1) Machine Building using Arduino : https://www.youtube.com/watch?v=ZdLs4QHct60
 2) Automatic Stamping Machine Building using PLC : https://www.youtube.com/watch?v=5QRKnYz4QP4
 3) Mini Machine project : https://www.youtube.com/watch?v=FwiGPVqmz78
+4) Thomas Franco YouTube channel : https://www.youtube.com/watch?v=3cE_8AMiy0I
