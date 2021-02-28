@@ -86,5 +86,5 @@
 ### 3.10) Selected Design 
 ### Concept-2
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/WhatsApp%20Image%202021-02-28%20at%2012.50.33%20PM.jpeg?raw=true)
-3.11)Detailed Drawing 
+### 3.11)Detailed Drawing 
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/WhatsApp%20Image%202021-02-28%20at%207.04.21%20PM.jpeg?raw=true)
