@@ -56,8 +56,8 @@
 ### 3.8)Pug Chart
 | Objectives | Concept-1 | Concept-2 | Concept -3| Concept-4|
 |------------|-----------|-----------|-----------|----------|
-| Machine should be Portable | | | |
-| Easy to use Machine | | | |
-| Ink color must be blue | | | |
-| Aesthetically pleasing | | | |
+| Machine should be Portable | Datum | 0 | 0 | 0 |
+| Easy to use Machine | Datum | + | 0 | - |
+| Ink color must be blue | Datum | 0 | 0 | 0 |
+| Aesthetically pleasing | Datum | ++ | - | - |
  
