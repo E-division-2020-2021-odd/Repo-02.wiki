@@ -13,6 +13,7 @@
 
 ### 4.3) Flow Chart for the operation of machine
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Automatic%20Stamping%20Machine.png?raw=true)
+
 ### 4.4) Bill Of Materials
 | SL.NO	| PART NAME | MATERIALS WITH WHICH THE PART IS MADE OF | SPECIFICATIONS OF PART | QUANTITY REQ. | FABRICATION PROCESS |
 |-------|-----------|------------------------------------------|------------------------|---------------|---------------------|
@@ -30,4 +31,7 @@
 | 12.| Adapter | | 12volts | 1 | |
 | 13.| Wires | | Copper wires: M to M , M & F , M & M | 20 |  |
 | 14.| LED | | Red colored | | |
+
+### 4.5)Battery Sizing and Motor Sizing
+
   
