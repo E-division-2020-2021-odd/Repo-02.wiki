@@ -84,9 +84,9 @@
 | Concept-3 | Ink color must be blue color | 0 | The color is same as that of Datum |
 | Concept-3 | Aesthetically pleasing | 0 | No much Aesthetic difference when compared to the datum  |
 | Concept-4 | Machine should be Portable | 0 | The concept is equally portable as compared to the Datum |
-| Concept-4 | Easy to use Machine | | |
+| Concept-4 | Easy to use Machine | - | The piston mechanism makes considerable amount of noise and requires frequent lubrication |
 | Concept-4 | Ink color must be blue color | 0 | The color is same as that of Datum |
-| Concept-4 | Aesthetically pleasing | | |
+| Concept-4 | Aesthetically pleasing | - | Not much aesthetically pleasing due to the piston mechanism as it has greasing and oiling done to it  |
 ### 3.10) Selected Design 
 ### Concept-2
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/WhatsApp%20Image%202021-02-28%20at%2012.50.33%20PM.jpeg?raw=true)
