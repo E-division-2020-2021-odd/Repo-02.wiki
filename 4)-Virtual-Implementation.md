@@ -33,5 +33,6 @@
 | 14.| LED | | Red colored | | |
 
 ### 4.5)Battery Sizing and Motor Sizing
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Motor%20sizing%20n%20battery.jpeg?raw=true)
 
   
