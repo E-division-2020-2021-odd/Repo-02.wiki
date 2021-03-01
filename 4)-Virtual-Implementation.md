@@ -1,6 +1,15 @@
 ### 4.1) Circuit Diagram
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/circuit%203.png?raw=true)
 ### 4.2) Functioning
+1. When the power is provided to the machine , The motor starts to operate .
+2. The Motor rotates anti clockwise so that the screw mechanism moves towards the stamping site ( delay included ) .
+3. The Solenoid gets activated after reaching the stamping site by the help of precise delay functioning .
+4. The solenoid stamps the paper .
+5. After the stamping the solenoid gets deactivated .
+6. After stamping the motor involved with the screw mechanism gets activated and rotates clockwise so that the solenoid is taken to the ink stamp site ( Precise delay functioning).
+7. After reaching the ink stamp site the delay for solenoid ends and it gets activated and stamps on the ink stamp.
+8. The process repeats for total 3 hours which is the working power of the battery being used.
+
 ### 4.3) Flow Chart for the operation of machine
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Automatic%20Stamping%20Machine.png?raw=true)
 ### 4.4) Bill Of Materials
