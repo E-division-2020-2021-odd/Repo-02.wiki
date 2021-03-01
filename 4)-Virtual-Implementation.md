@@ -1,6 +1,7 @@
 ### 4.1) Circuit Diagram
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/circuit%203.png?raw=true)
 ### 4.2) Functioning
+  ###  note: The functioning of the machine is mainly based on the time delay mechanism of the motors and the solenoid.
 1. When the power is provided to the machine , The motor starts to operate .
 2. The Motor rotates anti clockwise so that the screw mechanism moves towards the stamping site ( delay included ) .
 3. The Solenoid gets activated after reaching the stamping site by the help of precise delay functioning .
