@@ -22,7 +22,7 @@
 
 
 ### 3.3) Functional Clustering 
-![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/stamp%20clst%20final.png?raw=true)
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/Function%20clustering.jpeg?raw=true)
 
 
 
