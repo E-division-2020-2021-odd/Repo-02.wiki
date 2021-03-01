@@ -48,6 +48,7 @@
 3) 3rd Concept
 ![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/WhatsApp%20Image%202021-02-28%20at%208.18.37%20PM.jpeg?raw=true)
 4) 4th Concept
+![](https://github.com/E-division-2020-2021-odd/Repo-02/blob/main/concept%204444.jpeg?raw=true)
 ### 3.7)Weightage to Objectives
 |Sl.No| Objectives | Weightage |
 |-----|------------|-----------|
