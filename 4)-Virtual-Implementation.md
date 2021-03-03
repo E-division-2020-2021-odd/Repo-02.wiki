@@ -26,7 +26,7 @@
 | 7.| Glue | | | 1 | 
 | 8.| Plastic pipe | |  | 1 |
 | 9.| Aluminium rod | Aluminium | 1.2 ft | 1 | 
-| 10.| Threaded rod | Steel | | 1|  
+| 10.| Threaded rod | Steel | 8mm | 1|  
 | 11.| Ink Pad | | Camlin | 1 | |
 | 12.| Adapter | | 12volts | 1 | |
 | 13.| Wires | | Copper wires: M to M , M & F , M & M | 20 |  |
